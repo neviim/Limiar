@@ -1,0 +1,58 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local.env
+credentials.json
+credentials.*.json
+credentials.env
+secrets.json
+secrets.*.json
+secrets.env
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+.aws/
+.ssh/
+
+# Dados de execução, bancos locais e registros
+.data/
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+logs/
+
+# Cópias locais e arquivos temporários
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.codex/
+.agents/
+
+# Dependências, cache e relatórios de teste
+node_modules/
+.cache/
+coverage/
+playwright-report/
+test-results/
+
+# Pacotes de distribuição gerados localmente
+/Limiar_Ghost_v*_Linux.zip
+/Limiar-historico.bundle
+
+# Grafo de análise gerado localmente
+/graphify-out/

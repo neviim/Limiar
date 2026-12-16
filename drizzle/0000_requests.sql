@@ -1,0 +1,1 @@
+CREATE TABLE ghost_requests(id TEXT PRIMARY KEY, payload TEXT NOT NULL, expires INTEGER NOT NULL);

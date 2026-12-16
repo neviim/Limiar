@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e14">
+  <title>Limiar Ghost · Acesso</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <header>
+    <div class="brand"><img src="logo.svg" width="34" height="36" alt="">LIMIAR</div>
+    <nav aria-label="Ferramentas">
+      <button data-act="compare" aria-label="Comparar métodos" title="Comparar métodos"><i data-i="compare"></i><span>Comparar</span></button>
+      <button data-act="history" aria-label="Histórico" title="Histórico"><i data-i="hist"></i><span>Histórico</span></button>
+      <button data-act="guide" class="help" aria-label="Como testar" title="Como testar"><i data-i="help"></i><span>Como testar</span></button>
+    </nav>
+  </header>
+  <main>
+    <aside aria-label="Mostrador">
+      <div id="dial">
+        <svg id="scale" viewBox="0 0 500 500" aria-hidden="true">
+          <circle r="242" cx="250" cy="250" class="outer"/>
+          <circle r="222" cx="250" cy="250" class="rail"/>
+          <g id="ticks"></g>
+          <circle r="199" cx="250" cy="250" class="inner"/>
+          <circle r="184" cx="250" cy="250" class="inner fine"/>
+          <circle id="arc" cx="250" cy="250" r="222" transform="rotate(-90 250 250)" pathLength="120" stroke-dasharray="0 120"/>
+          <g id="markers"></g>
+        </svg>
+        <div id="screen">
+          <img class="on" src="ghost.webp" alt="Ghost">
+          <img src="carro.webp" alt="Carro" aria-hidden="true">
+          <img src="erro.webp" alt="Ghost" aria-hidden="true">
+          <img src="ninja.webp" alt="Ninja" aria-hidden="true">
+        </div>
+        <div id="digits" role="group" aria-label="Teclado circular" aria-describedby="target" hidden></div>
+      </div>
+      <div class="identity"><strong id="caption">GhostKey</strong><span id="version">v0.4</span></div>
+      <div id="state"><i class="dot"></i><span>Aguardando solicitação</span></div>
+    </aside>
+    <article aria-labelledby="title">
+      <div id="progress">
+        <div class="steps" aria-hidden="true"><i></i><i></i><i></i></div>
+        <span id="step"></span>
+        <span id="time" role="timer"></span>
+      </div>
+      <div id="panel"></div>
+      <noscript>Ative o JavaScript para iniciar a simulação.</noscript>
+    </article>
+  </main>
+  <footer>
+    <span><i data-i="shield"></i>Ambiente de simulação</span>
+    <div class="foot-tools">
+      <button id="motion" data-act="motion" aria-label="Pausar animação" title="Pausar animação"><i data-i="pause"></i></button>
+      <span id="host"></span><span class="build">v0.7</span>
+    </div>
+  </footer>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" class="sr" role="status"></div>
+  <script src="app.js"></script>
+  <script src="mist.js"></script>
+</body>
+</html>

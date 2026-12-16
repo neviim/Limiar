@@ -1,0 +1,13 @@
+{
+  "name": "limiar-ghost",
+  "version": "0.7.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node compose.mjs Offline.html",
+    "start": "node local.mjs",
+    "test": "node test.mjs",
+    "test:browser": "node test-browser.mjs"
+  }
+}
