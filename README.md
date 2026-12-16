@@ -6,6 +6,15 @@
 
 Laboratório de autorização com dados fictícios. Abra **Offline.html** no navegador para testar sem instalação. As fontes, imagens e scripts ficam no próprio arquivo. A versão offline valida os quatro métodos na aba. Para verificar assinaturas no servidor ou experimentar uma passkey de laboratório, inicie a versão local.
 
+## Documentação
+
+| Documento | Conteúdo |
+|---|---|
+| [Arquitetura](docs/ARQUITETURA.md) | Organização do código, fluxo de um pedido e como fazer uma mudança |
+| [API local](docs/API.md) | Campos, respostas, erros e exemplo em Node.js |
+| [Protocolo](PROTOCOLO.md) | Roteiro de comparação, garantias e limites de segurança |
+| [Validação](VALIDACAO.md) | Testes executados e verificações pendentes |
+
 ## Iniciar no Linux
 
 Na pasta do projeto, com Bash e Node.js 24 ou superior com `node:sqlite`, execute
